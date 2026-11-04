@@ -14,7 +14,7 @@
   
 **最新博客文章**
 <!-- BLOG-POST-LIST:START -->
-- [frp Minecraft 联机教程](https://blog.zhaizz.top/02.指南/01.软件安装/08.frp-minecraft)
+- [三星 S10 5G 刷机与获取 Root](https://blog.zhaizz.top/02.指南/05.刷机/03.s10_5g)
+- [frp Minecraft 联机教程](https://blog.zhaizz.top/02.指南/01.软件安装/08.frp_minecraft)
 - [VMware 关闭后台服务](https://blog.zhaizz.top/02.指南/04.系统安装/06.vmware)
-- [Windows 下 Node.js / npm 全局包与缓存路径修改及环境变量配置](https://blog.zhaizz.top/02.指南/01.软件安装/06.npm-prefix-config)
 <!-- BLOG-POST-LIST:END -->
