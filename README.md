@@ -15,6 +15,6 @@
 **最新博客文章**
 <!-- BLOG-POST-LIST:START -->
 - [Magpie 服务器网关部署：一台机器管住所有模型](https://blog.zhaizz.top/02.指南/03.ai/03.magpie_gateway)
+- [一加 7 Pro 刷机](https://blog.zhaizz.top/02.指南/05.刷机/04.oneplus7pro)
 - [三星 S10 5G 刷机与获取 Root](https://blog.zhaizz.top/02.指南/05.刷机/03.s10_5g)
-- [frp Minecraft 联机教程](https://blog.zhaizz.top/02.指南/01.软件安装/08.frp_minecraft)
 <!-- BLOG-POST-LIST:END -->
