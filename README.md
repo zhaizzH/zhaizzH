@@ -2,6 +2,8 @@
 
 **一只纯业余的编程爱好者**
 
+  [![Wakatime](https://wakatime.com/badge/user/fda8358e-1f10-4544-a8c4-707f0acfc4bd.svg)](https://wakatime.com/@fda8358e-1f10-4544-a8c4-707f0acfc4bd)
+
   [![Languages](https://skillicons.dev/icons?i=java,py,js,nodejs)](https://skillicons.dev)
 
   [![Frontend](https://skillicons.dev/icons?i=html,css,vue)](https://skillicons.dev)
