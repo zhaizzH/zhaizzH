@@ -16,9 +16,9 @@
   
 **最新博客文章**
 <!-- BLOG-POST-LIST:START -->
+- [方舟手游用 frp 联机：手机开服，公网直连](https://blog.zhaizz.top/blog/ark_mobile_frp)
 - [Magpie 服务器网关部署：一台机器管住所有模型](https://blog.zhaizz.top/blog/magpie_gateway)
 - [一加 7 Pro 刷机](https://blog.zhaizz.top/blog/oneplus7pro_flash)
 - [三星 S10 5G 刷机与获取 Root](https://blog.zhaizz.top/blog/s10_5g_flash)
 - [frp Minecraft 联机教程](https://blog.zhaizz.top/blog/frp_minecraft)
-- [VMware 关闭后台服务](https://blog.zhaizz.top/blog/vmware)
 <!-- BLOG-POST-LIST:END -->
