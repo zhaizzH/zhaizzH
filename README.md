@@ -1,13 +1,8 @@
-### Hi, I'm 宅宅宅 👋
+### Hi I`m  宅宅宅👋
 
-**一只纯业余的编程爱好者**，业余折腾开源项目，偶尔写写博客。
-
-- 📝 博客：[blog.zhaizz.top](https://blog.zhaizz.top)
-- 🚀 项目：[Eta](https://github.com/zhaizzH/Eta) · [AnimeTracker](https://github.com/zhaizzH/AnimeTracker) · [zhai-skills](https://github.com/zhaizzH/zhai-skills)
+**一只纯业余的编程爱好者**
 
   [![Wakatime](https://wakatime.com/badge/user/fda8358e-1f10-4544-a8c4-707f0acfc4bd.svg)](https://wakatime.com/@fda8358e-1f10-4544-a8c4-707f0acfc4bd)
-
-## 🧰 技术栈
 
   ![Java](https://img.shields.io/static/v1?label=Java&message=Languages&color=007ec6&style=flat&logo=openjdk&logoColor=white&labelColor=555)  ![Python](https://img.shields.io/static/v1?label=Python&message=Languages&color=007ec6&style=flat&logo=python&logoColor=white&labelColor=555)  ![JavaScript](https://img.shields.io/static/v1?label=JavaScript&message=Languages&color=007ec6&style=flat&logo=javascript&logoColor=white&labelColor=555)  ![Node.js](https://img.shields.io/static/v1?label=Node.js&message=Languages&color=007ec6&style=flat&logo=nodedotjs&logoColor=white&labelColor=555)
 
@@ -18,8 +13,8 @@
   ![Docker](https://img.shields.io/static/v1?label=Docker&message=DevOps&color=007ec6&style=flat&logo=docker&logoColor=white&labelColor=555)  ![Cloudflare](https://img.shields.io/static/v1?label=Cloudflare&message=DevOps&color=007ec6&style=flat&logo=cloudflare&logoColor=white&labelColor=555)  ![Nginx](https://img.shields.io/static/v1?label=Nginx&message=DevOps&color=007ec6&style=flat&logo=nginx&logoColor=white&labelColor=555)  ![Linux](https://img.shields.io/static/v1?label=Linux&message=DevOps&color=007ec6&style=flat&logo=linux&logoColor=white&labelColor=555)  ![MySQL](https://img.shields.io/static/v1?label=MySQL&message=DevOps&color=007ec6&style=flat&logo=mysql&logoColor=white&labelColor=555)
 
   ![npm](https://img.shields.io/static/v1?label=npm&message=Others&color=007ec6&style=flat&logo=npm&logoColor=white&labelColor=555)  ![pnpm](https://img.shields.io/static/v1?label=pnpm&message=Others&color=007ec6&style=flat&logo=pnpm&logoColor=white&labelColor=555)  ![Markdown](https://img.shields.io/static/v1?label=Markdown&message=Others&color=007ec6&style=flat&logo=markdown&logoColor=white&labelColor=555)
-
-## 📝 最新博客文章
+  
+**最新博客文章**
 <!-- BLOG-POST-LIST:START -->
 - [方舟手游用 frp 联机：手机开服，公网直连](https://blog.zhaizz.top/blog/ark_mobile_frp)
 - [Magpie 服务器网关部署：一台机器管住所有模型](https://blog.zhaizz.top/blog/magpie_gateway)
